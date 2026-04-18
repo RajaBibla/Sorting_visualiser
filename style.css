@@ -1,0 +1,96 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c3e);
+    color: white;
+}
+
+/* Title */
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+}
+
+/* Controls layout */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+/* Buttons */
+button {
+    transition: all 0.3s ease;
+    border-radius: 10px !important;
+    font-weight: 500;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+/* Sliders */
+input[type="range"] {
+    accent-color: #00d4ff;
+    cursor: pointer;
+}
+
+/* Bars container */
+.flex-container {
+    margin-top: 40px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 500px;
+    gap: 2px;
+}
+
+nav .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.6);
+}
+
+/* Bars */
+.flex-item {
+    background: linear-gradient(180deg, #00ffa6, #00c3ff);
+    border-radius: 3px;
+    width: 10px;
+    transition: all 0.2s ease;
+}
+
+/* Sorting colors */
+.bar {
+    box-shadow: 0 0 5px rgba(0,255,200,0.5);
+}
+
+/* Complexity box */
+#complexity {
+    margin: 20px auto;
+    text-align: center;
+    padding: 15px 25px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    width: fit-content;
+    backdrop-filter: blur(10px);
+}
+#complexity h4 {
+    color: #00d4ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .flex-item {
+        width: 5px;
+    }
+}
